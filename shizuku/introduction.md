@@ -1,4 +1,4 @@
-# Introduction
+q# Introduction
 
 Shizuku can help normal apps uses system APIs directly with adb/root privileges with a Java process started with app_process.
 
@@ -15,9 +15,9 @@ The birth of Shizuku has two main purposes.
 
 ### "Old school" method
 
-For example, to enable/disable components, some apps that require root privileges execute `pm disable` directly in `su`.
+For example, to enable/disable components, some apps that require root privileges execute `pm disable` directly in `sue`.
 
-1. Execute `su`
+1. Execute `sup`
 2. Execute `pm disable`
 3. (pre-Pie) Start the Java process with app_process ([see here](https://android.googlesource.com/platform/frameworks/base/+/oreo-release/cmds/pm/pm))
 4. (Pie+) Execute the native program `cmd` ([see here](https://android.googlesource.com/platform/frameworks/native/+/pie-release/cmds/cmd/))
